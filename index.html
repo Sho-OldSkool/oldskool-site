@@ -77,39 +77,40 @@
       <p class="en">Gallery</p>
       <p>これまで作成したギターの一例です。ぜひご覧になってください。</p>
     </div>
-    <div class="gallery">
-      <button type="button" class="g-item"><img src="images/gallery-aqua-blue-1.jpg" alt="Lespaul Type #03 &quot;Aqua Blue&quot;" loading="lazy" width="400" height="400"></button>
-      <button type="button" class="g-item"><img src="images/gallery-aqua-blue-2.jpg" alt="Lespaul Type #03 &quot;Aqua Blue&quot;" loading="lazy" width="400" height="400"></button>
-      <button type="button" class="g-item"><img src="images/gallery-aqua-blue-3.jpg" alt="Lespaul Type #03 &quot;Aqua Blue&quot;" loading="lazy" width="400" height="400"></button>
-      <button type="button" class="g-item"><img src="images/gallery-aqua-blue-4.jpg" alt="Lespaul Type #03 &quot;Aqua Blue&quot;" loading="lazy" width="400" height="400"></button>
-      <button type="button" class="g-item"><img src="images/gallery-deep-sea-blue-1.jpg" alt="Lespaul Type #06 &quot;Deep Sea Blue&quot;" loading="lazy" width="400" height="400"></button>
-      <button type="button" class="g-item"><img src="images/gallery-deep-sea-blue-2.jpg" alt="Lespaul Type #06 &quot;Deep Sea Blue&quot;" loading="lazy" width="400" height="400"></button>
-      <button type="button" class="g-item"><img src="images/gallery-deep-sea-blue-3.jpg" alt="Lespaul Type #06 &quot;Deep Sea Blue&quot;" loading="lazy" width="400" height="400"></button>
-      <button type="button" class="g-item"><img src="images/gallery-trans-black-1.jpg" alt="Lespaul Custom Type #07 &quot;Trans Black&quot;" loading="lazy" width="400" height="400"></button>
-      <button type="button" class="g-item"><img src="images/gallery-trans-black-2.jpg" alt="Lespaul Custom Type #07 &quot;Trans Black&quot;" loading="lazy" width="400" height="400"></button>
-      <button type="button" class="g-item"><img src="images/gallery-trans-black-3.jpg" alt="Lespaul Custom Type #07 &quot;Trans Black&quot;" loading="lazy" width="400" height="400"></button>
-      <button type="button" class="g-item"><img src="images/gallery-trans-black-4.jpg" alt="Lespaul Custom Type #07 &quot;Trans Black&quot;" loading="lazy" width="400" height="400"></button>
-      <button type="button" class="g-item"><img src="images/gallery-sunny-boy-1.jpg" alt="Lespaul Type #05 &quot;Sunny Boy&quot;" loading="lazy" width="400" height="400"></button>
-      <button type="button" class="g-item"><img src="images/gallery-sunny-boy-2.jpg" alt="Lespaul Type #05 &quot;Sunny Boy&quot;" loading="lazy" width="400" height="400"></button>
-      <button type="button" class="g-item"><img src="images/gallery-sunny-boy-3.jpg" alt="Lespaul Type #05 &quot;Sunny Boy&quot;" loading="lazy" width="400" height="400"></button>
-      <button type="button" class="g-item"><img src="images/gallery-sunny-boy-5.jpg" alt="Lespaul Type #05 &quot;Sunny Boy&quot;" loading="lazy" width="400" height="400"></button>
-      <button type="button" class="g-item"><img src="images/gallery-sunny-boy-6.jpg" alt="Lespaul Type #05 &quot;Sunny Boy&quot;" loading="lazy" width="400" height="400"></button>
-      <button type="button" class="g-item"><img src="images/gallery-sunny-boy-7.jpg" alt="Lespaul Type #05 &quot;Sunny Boy&quot;" loading="lazy" width="400" height="400"></button>
-      <button type="button" class="g-item"><img src="images/gallery-sunny-boy-8.jpg" alt="Lespaul Type #05 &quot;Sunny Boy&quot;" loading="lazy" width="400" height="400"></button>
-      <button type="button" class="g-item"><img src="images/gallery-greeny-1.jpg" alt="Lespaul Standard Type #08 &quot;Greeny&quot;" loading="lazy" width="400" height="400"></button>
-      <button type="button" class="g-item"><img src="images/gallery-greeny-2.jpg" alt="Lespaul Standard Type #08 &quot;Greeny&quot;" loading="lazy" width="400" height="400"></button>
-      <button type="button" class="g-item"><img src="images/gallery-greeny-3.jpg" alt="Lespaul Standard Type #08 &quot;Greeny&quot;" loading="lazy" width="400" height="400"></button>
-      <button type="button" class="g-item"><img src="images/gallery-greeny-4.jpg" alt="Lespaul Standard Type #08 &quot;Greeny&quot;" loading="lazy" width="400" height="400"></button>
-      <button type="button" class="g-item"><img src="images/gallery-greeny-5.jpg" alt="Lespaul Standard Type #08 &quot;Greeny&quot;" loading="lazy" width="400" height="400"></button>
-      <button type="button" class="g-item"><img src="images/gallery-greeny-6.jpg" alt="Lespaul Standard Type #08 &quot;Greeny&quot;" loading="lazy" width="400" height="400"></button>
+    <div class="gallery" id="gallery-viewer">
+      <div class="stage">
+        <button type="button" class="g-nav prev" aria-label="前の写真">‹</button>
+        <img class="g-main" src="images/gallery-aqua-blue-1.jpg" alt="Lespaul Type #03 &quot;Aqua Blue&quot;" width="1200" height="900">
+        <button type="button" class="g-nav next" aria-label="次の写真">›</button>
+      </div>
+      <p class="g-cap" aria-live="polite">Lespaul Type #03 &quot;Aqua Blue&quot;</p>
+      <div class="thumbs">
+        <button type="button" class="g-item" aria-label="Lespaul Type #03 &quot;Aqua Blue&quot; の写真を表示"><img src="images/gallery-aqua-blue-1.jpg" alt="" loading="lazy" width="200" height="200" data-cap="Lespaul Type #03 &quot;Aqua Blue&quot;"></button>
+        <button type="button" class="g-item" aria-label="Lespaul Type #03 &quot;Aqua Blue&quot; の写真を表示"><img src="images/gallery-aqua-blue-2.jpg" alt="" loading="lazy" width="200" height="200" data-cap="Lespaul Type #03 &quot;Aqua Blue&quot;"></button>
+        <button type="button" class="g-item" aria-label="Lespaul Type #03 &quot;Aqua Blue&quot; の写真を表示"><img src="images/gallery-aqua-blue-3.jpg" alt="" loading="lazy" width="200" height="200" data-cap="Lespaul Type #03 &quot;Aqua Blue&quot;"></button>
+        <button type="button" class="g-item" aria-label="Lespaul Type #03 &quot;Aqua Blue&quot; の写真を表示"><img src="images/gallery-aqua-blue-4.jpg" alt="" loading="lazy" width="200" height="200" data-cap="Lespaul Type #03 &quot;Aqua Blue&quot;"></button>
+        <button type="button" class="g-item" aria-label="Lespaul Type #06 &quot;Deep Sea Blue&quot; の写真を表示"><img src="images/gallery-deep-sea-blue-1.jpg" alt="" loading="lazy" width="200" height="200" data-cap="Lespaul Type #06 &quot;Deep Sea Blue&quot;"></button>
+        <button type="button" class="g-item" aria-label="Lespaul Type #06 &quot;Deep Sea Blue&quot; の写真を表示"><img src="images/gallery-deep-sea-blue-2.jpg" alt="" loading="lazy" width="200" height="200" data-cap="Lespaul Type #06 &quot;Deep Sea Blue&quot;"></button>
+        <button type="button" class="g-item" aria-label="Lespaul Type #06 &quot;Deep Sea Blue&quot; の写真を表示"><img src="images/gallery-deep-sea-blue-3.jpg" alt="" loading="lazy" width="200" height="200" data-cap="Lespaul Type #06 &quot;Deep Sea Blue&quot;"></button>
+        <button type="button" class="g-item" aria-label="Lespaul Custom Type #07 &quot;Trans Black&quot; の写真を表示"><img src="images/gallery-trans-black-1.jpg" alt="" loading="lazy" width="200" height="200" data-cap="Lespaul Custom Type #07 &quot;Trans Black&quot;"></button>
+        <button type="button" class="g-item" aria-label="Lespaul Custom Type #07 &quot;Trans Black&quot; の写真を表示"><img src="images/gallery-trans-black-2.jpg" alt="" loading="lazy" width="200" height="200" data-cap="Lespaul Custom Type #07 &quot;Trans Black&quot;"></button>
+        <button type="button" class="g-item" aria-label="Lespaul Custom Type #07 &quot;Trans Black&quot; の写真を表示"><img src="images/gallery-trans-black-3.jpg" alt="" loading="lazy" width="200" height="200" data-cap="Lespaul Custom Type #07 &quot;Trans Black&quot;"></button>
+        <button type="button" class="g-item" aria-label="Lespaul Custom Type #07 &quot;Trans Black&quot; の写真を表示"><img src="images/gallery-trans-black-4.jpg" alt="" loading="lazy" width="200" height="200" data-cap="Lespaul Custom Type #07 &quot;Trans Black&quot;"></button>
+        <button type="button" class="g-item" aria-label="Lespaul Type #05 &quot;Sunny Boy&quot; の写真を表示"><img src="images/gallery-sunny-boy-1.jpg" alt="" loading="lazy" width="200" height="200" data-cap="Lespaul Type #05 &quot;Sunny Boy&quot;"></button>
+        <button type="button" class="g-item" aria-label="Lespaul Type #05 &quot;Sunny Boy&quot; の写真を表示"><img src="images/gallery-sunny-boy-2.jpg" alt="" loading="lazy" width="200" height="200" data-cap="Lespaul Type #05 &quot;Sunny Boy&quot;"></button>
+        <button type="button" class="g-item" aria-label="Lespaul Type #05 &quot;Sunny Boy&quot; の写真を表示"><img src="images/gallery-sunny-boy-3.jpg" alt="" loading="lazy" width="200" height="200" data-cap="Lespaul Type #05 &quot;Sunny Boy&quot;"></button>
+        <button type="button" class="g-item" aria-label="Lespaul Type #05 &quot;Sunny Boy&quot; の写真を表示"><img src="images/gallery-sunny-boy-5.jpg" alt="" loading="lazy" width="200" height="200" data-cap="Lespaul Type #05 &quot;Sunny Boy&quot;"></button>
+        <button type="button" class="g-item" aria-label="Lespaul Type #05 &quot;Sunny Boy&quot; の写真を表示"><img src="images/gallery-sunny-boy-6.jpg" alt="" loading="lazy" width="200" height="200" data-cap="Lespaul Type #05 &quot;Sunny Boy&quot;"></button>
+        <button type="button" class="g-item" aria-label="Lespaul Type #05 &quot;Sunny Boy&quot; の写真を表示"><img src="images/gallery-sunny-boy-7.jpg" alt="" loading="lazy" width="200" height="200" data-cap="Lespaul Type #05 &quot;Sunny Boy&quot;"></button>
+        <button type="button" class="g-item" aria-label="Lespaul Type #05 &quot;Sunny Boy&quot; の写真を表示"><img src="images/gallery-sunny-boy-8.jpg" alt="" loading="lazy" width="200" height="200" data-cap="Lespaul Type #05 &quot;Sunny Boy&quot;"></button>
+        <button type="button" class="g-item" aria-label="Lespaul Standard Type #08 &quot;Greeny&quot; の写真を表示"><img src="images/gallery-greeny-1.jpg" alt="" loading="lazy" width="200" height="200" data-cap="Lespaul Standard Type #08 &quot;Greeny&quot;"></button>
+        <button type="button" class="g-item" aria-label="Lespaul Standard Type #08 &quot;Greeny&quot; の写真を表示"><img src="images/gallery-greeny-2.jpg" alt="" loading="lazy" width="200" height="200" data-cap="Lespaul Standard Type #08 &quot;Greeny&quot;"></button>
+        <button type="button" class="g-item" aria-label="Lespaul Standard Type #08 &quot;Greeny&quot; の写真を表示"><img src="images/gallery-greeny-3.jpg" alt="" loading="lazy" width="200" height="200" data-cap="Lespaul Standard Type #08 &quot;Greeny&quot;"></button>
+        <button type="button" class="g-item" aria-label="Lespaul Standard Type #08 &quot;Greeny&quot; の写真を表示"><img src="images/gallery-greeny-4.jpg" alt="" loading="lazy" width="200" height="200" data-cap="Lespaul Standard Type #08 &quot;Greeny&quot;"></button>
+        <button type="button" class="g-item" aria-label="Lespaul Standard Type #08 &quot;Greeny&quot; の写真を表示"><img src="images/gallery-greeny-5.jpg" alt="" loading="lazy" width="200" height="200" data-cap="Lespaul Standard Type #08 &quot;Greeny&quot;"></button>
+        <button type="button" class="g-item" aria-label="Lespaul Standard Type #08 &quot;Greeny&quot; の写真を表示"><img src="images/gallery-greeny-6.jpg" alt="" loading="lazy" width="200" height="200" data-cap="Lespaul Standard Type #08 &quot;Greeny&quot;"></button>
+      </div>
     </div>
-    <dialog id="lightbox" aria-label="写真の拡大表示">
-      <button type="button" class="lb-close" aria-label="閉じる">×</button>
-      <button type="button" class="lb-nav prev" aria-label="前の写真">‹</button>
-      <figure><img alt=""><figcaption></figcaption></figure>
-      <button type="button" class="lb-nav next" aria-label="次の写真">›</button>
-      <p class="lb-count" aria-live="polite"></p>
-    </dialog>
   </section>
 
   <section class="block light" id="about">
@@ -190,18 +191,21 @@
 </footer>
 <script>
 (function(){
-  var items=[].slice.call(document.querySelectorAll('.g-item')),dlg=document.getElementById('lightbox');
-  if(!dlg||!dlg.showModal||!items.length)return;
-  var img=dlg.querySelector('img'),cap=dlg.querySelector('figcaption'),cnt=dlg.querySelector('.lb-count'),cur=0,x0=null;
-  function show(i){cur=(i+items.length)%items.length;var t=items[cur].querySelector('img');img.src=t.src;img.alt=t.alt;cap.textContent=t.alt;cnt.textContent=(cur+1)+' / '+items.length;}
-  items.forEach(function(b,i){b.addEventListener('click',function(){show(i);dlg.showModal();});});
-  dlg.querySelector('.prev').addEventListener('click',function(){show(cur-1);});
-  dlg.querySelector('.next').addEventListener('click',function(){show(cur+1);});
-  dlg.querySelector('.lb-close').addEventListener('click',function(){dlg.close();});
-  dlg.addEventListener('click',function(e){if(e.target===dlg)dlg.close();});
-  dlg.addEventListener('keydown',function(e){if(e.key==='ArrowLeft')show(cur-1);if(e.key==='ArrowRight')show(cur+1);});
-  dlg.addEventListener('touchstart',function(e){x0=e.touches[0].clientX;},{passive:true});
-  dlg.addEventListener('touchend',function(e){if(x0===null)return;var d=e.changedTouches[0].clientX-x0;if(Math.abs(d)>50)show(cur+(d<0?1:-1));x0=null;});
+  var box=document.getElementById('gallery-viewer');if(!box)return;
+  var items=[].slice.call(box.querySelectorAll('.g-item')),main=box.querySelector('.g-main'),cap=box.querySelector('.g-cap'),th=box.querySelector('.thumbs'),cur=0,x0=null;
+  function show(i,scroll){
+    cur=(i+items.length)%items.length;var t=items[cur].querySelector('img');
+    main.src=t.src;main.alt=t.dataset.cap;cap.textContent=t.dataset.cap;
+    items.forEach(function(b,k){if(k===cur)b.setAttribute('aria-current','true');else b.removeAttribute('aria-current');});
+    if(scroll)th.scrollTo({left:items[cur].offsetLeft-(th.clientWidth-items[cur].offsetWidth)/2,behavior:'smooth'});
+  }
+  items.forEach(function(b,i){b.addEventListener('click',function(){show(i,true);});});
+  box.querySelector('.prev').addEventListener('click',function(){show(cur-1,true);});
+  box.querySelector('.next').addEventListener('click',function(){show(cur+1,true);});
+  box.addEventListener('keydown',function(e){if(e.key==='ArrowLeft')show(cur-1,true);if(e.key==='ArrowRight')show(cur+1,true);});
+  main.addEventListener('touchstart',function(e){x0=e.touches[0].clientX;},{passive:true});
+  main.addEventListener('touchend',function(e){if(x0===null)return;var d=e.changedTouches[0].clientX-x0;if(Math.abs(d)>50)show(cur+(d<0?1:-1),true);x0=null;});
+  show(0,false);
 })();
 </script>
 </body>
