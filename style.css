@@ -126,3 +126,7 @@ address{font-style:normal;margin-bottom:1.5rem}
 .g-item:hover{opacity:.85}
 .g-item[aria-current="true"]{border-color:var(--aqua);opacity:1}
 @media(max-width:640px){.g-item{flex-basis:72px}.g-nav{width:40px;height:40px}}
+
+/* ギャラリー(黒) → 当店について(明るいグレー) を、グラデーションでなじませる */
+#about{background:linear-gradient(#0a0b0c,var(--paper) 220px) var(--paper);padding-top:calc(220px + clamp(1rem,3vw,2rem))}
+@media(max-width:640px){#about{background:linear-gradient(#0a0b0c,var(--paper) 140px) var(--paper);padding-top:calc(140px + 1rem)}}
