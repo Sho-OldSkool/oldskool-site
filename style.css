@@ -153,3 +153,22 @@ address{font-style:normal;margin-bottom:1.5rem}
 .legal h2{margin-top:2em}
 #about{background-size:100% 170px;padding-top:calc(170px + 1rem)}
 @media(max-width:640px){#about{background-size:100% 130px;padding-top:calc(130px + .5rem)}}
+
+/* トップ: ロゴマークとブランド名をセットで上寄せ、少し間をあけてタグライン */
+.hero{align-items:start;padding-top:clamp(2rem,10vh,6.5rem)}
+.hero-mark{margin-bottom:.2rem}
+.hero-logo{margin-bottom:2.6rem}
+
+/* Instagram: スマホは通常表示、PCは右下に浮かせる */
+.ig-bar{display:none}
+@media(min-width:1100px){
+  #instagram{padding:0;background:none}
+  #instagram .wrap>h2,#instagram .wrap>.en,#instagram .wrap>p{display:none}
+  .ig-feed{position:fixed;right:1.25rem;bottom:1.25rem;z-index:20;display:block;width:350px;margin:0;background:#fff;border-radius:8px;box-shadow:0 8px 30px rgba(0,0,0,.4);overflow:hidden}
+  .ig-bar{display:flex;align-items:center;justify-content:space-between;padding:.35rem .5rem .35rem 1rem;background:var(--ink);color:var(--text);font:400 .85rem var(--en);letter-spacing:.12em}
+  .ig-toggle{width:32px;height:32px;border:0;border-radius:50%;background:transparent;color:var(--text);font:300 1.4rem/1 var(--en);cursor:pointer}
+  .ig-toggle:hover{color:var(--aqua)}
+  .ig-body{max-height:min(68vh,640px);overflow-y:auto}
+  .ig-feed.min .ig-body{display:none}
+  .ig-body .instagram-media{margin:0!important;max-width:100%!important}
+}

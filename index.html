@@ -154,10 +154,22 @@
       <h2>最新の投稿</h2>
       <p class="en">Instagram</p>
       <div class="ig-feed">
-        <blockquote class="instagram-media" data-instgrm-captioned data-instgrm-permalink="https://www.instagram.com/p/DbanbslSp3M/" data-instgrm-version="14"><a href="https://www.instagram.com/p/DbanbslSp3M/" target="_blank" rel="noopener">この投稿をInstagramで見る</a></blockquote>
+        <div class="ig-bar"><span>Instagram</span><button type="button" class="ig-toggle" aria-expanded="true" aria-label="Instagramの表示を小さくする">−</button></div>
+        <div class="ig-body">
+          <blockquote class="instagram-media" data-instgrm-captioned data-instgrm-permalink="https://www.instagram.com/p/DbanbslSp3M/" data-instgrm-version="14"><a href="https://www.instagram.com/p/DbanbslSp3M/" target="_blank" rel="noopener">この投稿をInstagramで見る</a></blockquote>
+        </div>
       </div>
       <p><a class="btn line" href="https://www.instagram.com/oldskool_guitars/" target="_blank" rel="noopener">Instagramでほかの投稿を見る</a></p>
     </div>
+    <script>
+document.querySelectorAll('.ig-toggle').forEach(function(b){
+  b.addEventListener('click',function(){
+    var f=b.closest('.ig-feed'),m=f.classList.toggle('min');
+    b.textContent=m?'+':'−';b.setAttribute('aria-expanded',String(!m));
+    b.setAttribute('aria-label',m?'Instagramの表示を開く':'Instagramの表示を小さくする');
+  });
+});
+</script>
     <script async src="https://www.instagram.com/embed.js"></script>
   </section>
 
