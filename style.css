@@ -31,8 +31,8 @@ p{margin:0 0 1.1em;max-width:40em}
 .hero{min-height:max(520px,calc(100svh - 62px));display:grid;place-items:center;text-align:center;padding:4rem 1rem;
   background:linear-gradient(rgba(15,17,19,.5),rgba(15,17,19,.88)),url("images/hero.jpg") center/cover no-repeat,radial-gradient(circle at 70% 30%,#1f3a3f,var(--ink) 70%)}
 .hero-inner{display:grid;justify-items:center}
-.hero-mark{width:64px;margin-bottom:.6rem}
-.hero-logo{width:min(440px,80vw);margin-bottom:.4rem}
+.hero-mark{width:84px;margin-bottom:.8rem}
+.hero-logo{width:min(440px,80vw);margin-bottom:1.6rem}
 .hero h1{font:300 clamp(.85rem,1.6vw,1.05rem)/1.6 var(--en);letter-spacing:.5em;margin:0 0 1.4rem;padding-left:.5em}
 .hero .lead{color:var(--text);margin:0 auto 1.6rem;max-width:30em}
 .hero-sns{list-style:none;display:flex;gap:.6rem;padding:0;margin:0 0 2rem;flex-wrap:wrap;justify-content:center}
