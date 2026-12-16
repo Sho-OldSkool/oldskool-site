@@ -131,9 +131,25 @@ address{font-style:normal;margin-bottom:1.5rem}
 #about{background:linear-gradient(to bottom,rgb(15,17,19) 0%,rgb(19,21,23) 8%,rgb(31,33,35) 17%,rgb(50,52,53) 25%,rgb(72,74,76) 33%,rgb(98,100,101) 42%,rgb(126,128,128) 50%,rgb(153,155,156) 58%,rgb(179,181,181) 67%,rgb(201,203,204) 75%,rgb(220,222,222) 83%,rgb(232,234,234) 92%,rgb(236,238,238) 100%) top/100% 300px no-repeat,var(--paper);padding-top:calc(300px + 1.5rem)}
 @media(max-width:640px){#about{background-size:100% 180px;padding-top:calc(180px + 1rem)}}
 
-/* サービス: 中央揃え + 各項目の上にアイコン */
-#service h2,#service .en{text-align:center;margin-inline:auto}
+/* サービス: 各項目の上にアイコン(見出しは左揃えのまま) */
 .steps li{border-top:0;padding-top:0;text-align:center}
 .steps li::before{content:none}
 .steps p{margin-inline:auto;max-width:22em}
 .step-icon{width:112px;height:112px;object-fit:contain;margin:0 auto 1.4rem}
+
+/* Instagram */
+.ig-feed{display:flex;flex-wrap:wrap;gap:1.5rem;justify-content:center;margin:2rem 0 2.5rem}
+.ig-feed .instagram-media{flex:1 1 326px;max-width:540px}
+
+/* 余白をつめる */
+.block{padding:clamp(2.5rem,6vw,4.5rem) 0}
+.block.light+.block.light{padding-top:0}
+.en{margin-bottom:1.4rem}
+.steps{gap:2rem}
+.features{margin-top:2.5rem}
+.gallery{margin-top:1.8rem}
+.ig-feed{margin:1.5rem 0}
+.contact-form{margin-top:2rem}
+.legal h2{margin-top:2em}
+#about{background-size:100% 170px;padding-top:calc(170px + 1rem)}
+@media(max-width:640px){#about{background-size:100% 130px;padding-top:calc(130px + .5rem)}}
