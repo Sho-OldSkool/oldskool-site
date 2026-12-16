@@ -53,7 +53,7 @@ p{margin:0 0 1.1em;max-width:40em}
 
 /* sections */
 .block{padding:clamp(3.5rem,9vw,7rem) 0}
-.block.deep{background:#0a0b0c}
+.block.deep{background:var(--ink)}
 .block.light{background:var(--paper);color:#1b1e20}
 .light a{color:var(--aqua-deep)} .light .btn{color:var(--ink)} .light .btn.line{color:var(--aqua-deep)}
 .light .en{color:#5c6568}
@@ -107,14 +107,14 @@ address{font-style:normal;margin-bottom:1.5rem}
 .spec dt{font-weight:700;color:#4a5356}.spec dd{margin:0}
 
 /* footer */
-.site-footer{padding:3rem 1rem;text-align:center;border-top:1px solid var(--line);font-size:.9rem;background:#0a0b0c}
+.site-footer{padding:3rem 1rem;text-align:center;border-top:1px solid var(--line);font-size:.9rem;background:var(--ink)}
 .site-footer p{margin:0 auto .6rem}
 .site-footer .shop{font:400 1rem var(--en);letter-spacing:.3em}
 .sns{list-style:none;padding:0;margin:1rem 0 0;display:flex;justify-content:center;gap:1.6rem;flex-wrap:wrap}
 @media(max-width:640px){.contact-form .row{grid-template-columns:1fr}.spec div{grid-template-columns:1fr;gap:.1rem}.site-header ul{gap:.1rem 1.1rem;font-size:.85rem}}
 
 .gallery{width:min(980px,100% - 2rem);margin:2.5rem auto 0}
-.stage{position:relative;background:#050606}
+.stage{position:relative}
 .g-main{display:block;width:100%;height:auto;aspect-ratio:4/3;max-height:72vh;object-fit:contain}
 .g-nav{position:absolute;top:50%;transform:translateY(-50%);width:48px;height:48px;border-radius:50%;border:1px solid var(--line);background:rgba(15,17,19,.6);color:#fff;font:300 1.8rem/1 var(--en);cursor:pointer}
 .g-nav:hover{border-color:var(--aqua);color:var(--aqua)}
@@ -127,6 +127,13 @@ address{font-style:normal;margin-bottom:1.5rem}
 .g-item[aria-current="true"]{border-color:var(--aqua);opacity:1}
 @media(max-width:640px){.g-item{flex-basis:72px}.g-nav{width:40px;height:40px}}
 
-/* ギャラリー(黒) → 当店について(明るいグレー) を、グラデーションでなじませる */
-#about{background:linear-gradient(#0a0b0c,var(--paper) 220px) var(--paper);padding-top:calc(220px + clamp(1rem,3vw,2rem))}
-@media(max-width:640px){#about{background:linear-gradient(#0a0b0c,var(--paper) 140px) var(--paper);padding-top:calc(140px + 1rem)}}
+/* ギャラリー(黒) → 当店について(明るいグレー): なめらかな階調でつなぐ */
+#about{background:linear-gradient(to bottom,rgb(15,17,19) 0%,rgb(19,21,23) 8%,rgb(31,33,35) 17%,rgb(50,52,53) 25%,rgb(72,74,76) 33%,rgb(98,100,101) 42%,rgb(126,128,128) 50%,rgb(153,155,156) 58%,rgb(179,181,181) 67%,rgb(201,203,204) 75%,rgb(220,222,222) 83%,rgb(232,234,234) 92%,rgb(236,238,238) 100%) top/100% 300px no-repeat,var(--paper);padding-top:calc(300px + 1.5rem)}
+@media(max-width:640px){#about{background-size:100% 180px;padding-top:calc(180px + 1rem)}}
+
+/* サービス: 中央揃え + 各項目の上にアイコン */
+#service h2,#service .en{text-align:center;margin-inline:auto}
+.steps li{border-top:0;padding-top:0;text-align:center}
+.steps li::before{content:none}
+.steps p{margin-inline:auto;max-width:22em}
+.step-icon{width:112px;height:112px;object-fit:contain;margin:0 auto 1.4rem}
