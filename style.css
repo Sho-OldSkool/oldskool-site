@@ -172,3 +172,14 @@ address{font-style:normal;margin-bottom:1.5rem}
   .ig-feed.min .ig-body{display:none}
   .ig-body .instagram-media{margin:0!important;max-width:100%!important}
 }
+
+/* 木材販売を主役に */
+.hero h1{font:500 clamp(1.5rem,3.4vw,2.3rem)/1.5 var(--jp);letter-spacing:.16em;margin:0 0 1rem;padding-left:.16em}
+.hero-cta{display:flex;flex-wrap:wrap;gap:.8rem;justify-content:center}
+.hero .btn.line{color:var(--text);border-color:rgba(255,255,255,.5)}
+.hero .btn.line:hover{background:var(--aqua);color:var(--ink);border-color:var(--aqua)}
+.block.wood{background:var(--ink-2)}
+.wood-grid{display:grid;gap:1.2rem;grid-template-columns:repeat(auto-fill,minmax(240px,1fr));margin:1.8rem 0 2rem}
+.wood .card{background:var(--ink)}
+.callout{margin:2rem 0 0;padding:1.4rem 1.6rem;border-left:3px solid var(--aqua);background:var(--ink-2);max-width:44rem}
+.callout p{margin:0 0 1rem}
