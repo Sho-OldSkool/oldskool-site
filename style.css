@@ -183,3 +183,22 @@ address{font-style:normal;margin-bottom:1.5rem}
 .wood .card{background:var(--ink)}
 .callout{margin:2rem 0 0;padding:1.4rem 1.6rem;border-left:3px solid var(--aqua);background:var(--ink-2);max-width:44rem}
 .callout p{margin:0 0 1rem}
+
+
+/* トップヒーロー：上段（ロゴ・事業内容）／下段（SNS・ボタン） */
+.hero-inner{width:min(100%,900px);}
+.hero-mark{margin-bottom:.2rem;}
+.hero-logo{margin-bottom:1.1rem;}
+.hero .lead{max-width:54rem;margin:0 auto;line-height:1.9;text-wrap:balance;}
+.hero-actions{display:grid;justify-items:center;gap:1rem;margin-top:3.2rem;}
+.hero-sns{margin:0;}
+.hero-cta{display:flex;flex-wrap:wrap;gap:.8rem;justify-content:center;}
+.hero-cta .btn.line{background:transparent;color:var(--text);border:1px solid rgba(255,255,255,.5);transition:background-color .2s ease,color .2s ease,border-color .2s ease;}
+.hero-cta .btn.line:hover{background:var(--aqua);color:var(--ink);border-color:var(--aqua);}
+@media(max-width:640px){
+  .hero{padding-inline:1.25rem;}
+  .hero .lead{max-width:34rem;font-size:.92rem;}
+  .hero-actions{margin-top:2.4rem;gap:.9rem;}
+  .hero-cta{gap:.65rem;}
+  .hero-cta .btn{padding:.75rem 1.35rem;font-size:.88rem;}
+}
