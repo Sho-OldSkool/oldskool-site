@@ -52,35 +52,6 @@
     </div>
   </section>
 
-  <section class="block wood" id="wood">
-    <div class="wrap">
-      <h2>木材販売</h2>
-      <p class="en">Wood</p>
-      <p>当店でストックしている木材をご紹介します。在庫が無い場合でも、杢目が近いものや、より上のグレードの木材を仕入れられる場合があります。お気軽にお問い合わせください。</p>
-      <div class="wood-grid">
-        <article class="card">
-          <img src="images/stock-canadian-2.jpg" alt="カナディアンメイプル No.2" width="443" height="431" loading="lazy">
-          <h3>カナディアンメイプル No.2</h3>
-          <p class="status">￥-ASK</p>
-          <a class="btn small" href="#contact">問い合わせ</a>
-        </article>
-        <article class="card">
-          <img src="images/stock-canadian-3.jpg" alt="カナディアンメイプル No.3" width="443" height="431" loading="lazy">
-          <h3>カナディアンメイプル No.3</h3>
-          <p class="status">￥-ASK</p>
-          <a class="btn small" href="#contact">問い合わせ</a>
-        </article>
-        <article class="card">
-          <img src="images/stock-canadian-4.jpg" alt="カナディアンメイプル No.4" width="443" height="431" loading="lazy">
-          <h3>カナディアンメイプル No.4</h3>
-          <p class="status">￥-ASK</p>
-          <a class="btn small" href="#contact">問い合わせ</a>
-        </article>
-      </div>
-      <p><a class="btn" href="stock.html">在庫をすべて見る</a></p>
-    </div>
-  </section>
-
   <section class="block" id="service">
     <div class="wrap">
       <h2>私たちのオーダーメイド</h2>
@@ -263,6 +234,14 @@ document.querySelectorAll('.ig-toggle').forEach(function(b){
   main.addEventListener('touchstart',function(e){x0=e.touches[0].clientX;},{passive:true});
   main.addEventListener('touchend',function(e){if(x0===null)return;var d=e.changedTouches[0].clientX-x0;if(Math.abs(d)>50)show(cur+(d<0?1:-1),true);x0=null;});
   show(0,false);
+})();
+</script>
+<script>
+(function(){
+  var h=document.querySelector('.site-header');if(!h)return;
+  function set(){document.documentElement.style.setProperty('--hh',h.offsetHeight+'px');}
+  set();window.addEventListener('resize',set);window.addEventListener('load',set);
+  if(document.fonts&&document.fonts.ready)document.fonts.ready.then(set);
 })();
 </script>
 </body>

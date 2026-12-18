@@ -28,7 +28,7 @@ p{margin:0 0 1.1em;max-width:40em}
 .site-header nav a:hover,.site-header nav a[aria-current]{border-bottom-color:var(--aqua)}
 
 /* hero */
-.hero{min-height:max(520px,calc(100svh - 62px));display:grid;place-items:center;text-align:center;padding:4rem 1rem;
+.hero{min-height:max(520px,calc(100svh - var(--hh,62px)));display:grid;place-items:center;text-align:center;padding:4rem 1rem;
   background:linear-gradient(rgba(15,17,19,.5),rgba(15,17,19,.88)),url("images/hero.jpg") center/cover no-repeat,radial-gradient(circle at 70% 30%,#1f3a3f,var(--ink) 70%)}
 .hero-inner{display:grid;justify-items:center}
 .hero-mark{width:84px;margin-bottom:.8rem}
@@ -206,7 +206,7 @@ address{font-style:normal;margin-bottom:1.5rem}
 
 /* トップヒーロー：ブランド情報を上段、SNS・CTAを画面下段に分離 */
 .hero{
-  min-height:max(520px,calc(100svh - 62px));
+  min-height:max(520px,calc(100svh - var(--hh,62px)));
   padding:clamp(2.5rem,7vh,6rem) 1rem;
   display:flex;
   align-items:stretch;
@@ -214,7 +214,7 @@ address{font-style:normal;margin-bottom:1.5rem}
 }
 .hero-inner{
   width:min(100%,900px);
-  min-height:calc(100svh - 62px - 2 * clamp(2.5rem,7vh,6rem));
+  min-height:calc(100svh - var(--hh,62px) - 2 * clamp(2.5rem,7vh,6rem));
   display:flex;
   flex-direction:column;
   align-items:center;
@@ -250,7 +250,7 @@ address{font-style:normal;margin-bottom:1.5rem}
 .hero-cta .btn.line:hover,.hero-cta .btn.line:focus-visible{background:var(--aqua);color:var(--ink);border-color:var(--aqua)}
 @media(max-width:640px){
   .hero{padding:2.5rem 1.25rem}
-  .hero-inner{min-height:calc(100svh - 62px - 5rem);gap:2rem}
+  .hero-inner{min-height:calc(100svh - var(--hh,62px) - 5rem);gap:2rem}
   .hero .lead{max-width:34rem;font-size:.92rem}
   .hero-actions{gap:.9rem}
   .hero-cta{gap:.65rem}
