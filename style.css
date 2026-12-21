@@ -29,7 +29,7 @@ p{margin:0 0 1.1em;max-width:40em}
 
 /* hero */
 .hero{min-height:max(520px,calc(100svh - var(--hh,62px)));display:grid;place-items:center;text-align:center;padding:4rem 1rem;
-  background:linear-gradient(rgba(15,17,19,.5),rgba(15,17,19,.88)),url("images/hero.jpg") center/cover no-repeat,radial-gradient(circle at 70% 30%,#1f3a3f,var(--ink) 70%)}
+  background:linear-gradient(rgba(15,17,19,.5),rgba(15,17,19,.88)),url("images/site/hero.jpg") center/cover no-repeat,radial-gradient(circle at 70% 30%,#1f3a3f,var(--ink) 70%)}
 .hero-inner{display:grid;justify-items:center}
 .hero-mark{width:84px;margin-bottom:.8rem}
 .hero-logo{width:min(440px,80vw);margin-bottom:1.6rem}
