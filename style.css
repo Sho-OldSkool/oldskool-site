@@ -90,7 +90,7 @@ address{font-style:normal;margin-bottom:1.5rem}
 /* stock */
 .cards{width:min(1080px,100% - 2rem);margin:2.5rem auto 0;display:grid;gap:1.4rem;grid-template-columns:repeat(auto-fill,minmax(240px,1fr))}
 .card{background:var(--ink-2);padding:0 0 1.3rem;text-align:center}
-.card img{width:100%;aspect-ratio:443/431;object-fit:cover;margin-bottom:.9rem;background:#23272a}
+.card img{width:100%;aspect-ratio:443/431;object-fit:contain;margin-bottom:.9rem;background:#23272a}
 .card h3{margin:0;font-size:1.02rem}
 .status{margin:.2rem auto .9rem;color:var(--aqua)}
 .card.sold img{opacity:.5}.card.sold .status{color:var(--dim)}
