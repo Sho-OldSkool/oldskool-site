@@ -269,3 +269,8 @@ address{font-style:normal;margin-bottom:1.5rem}
 .empty-note{width:min(1080px,100% - 2rem);max-width:none;margin:1.4rem auto 0;padding:1.4rem;border:1px dashed var(--line);color:var(--dim);text-align:center}
 .btn:disabled{background:#2b2f33;color:#6f777b;cursor:not-allowed}
 .btn:disabled:hover{background:#2b2f33;color:#6f777b}
+
+/* お問い合わせフォームの送信結果 */
+.form-status{margin:0;min-height:1.4em;font-size:.92rem}
+.form-status.ok{color:var(--aqua-deep);font-weight:700}
+.form-status.err{color:#a3281c}

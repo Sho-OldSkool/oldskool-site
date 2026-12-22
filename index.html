@@ -192,16 +192,18 @@ document.querySelectorAll('.ig-toggle').forEach(function(b){
       <p>基本的に年中無休ですが、不定休の為、お電話が繋がらない場合はメールやLINEにてお問合せ下さい。</p>
       <p><a class="btn line" href="https://lin.ee/YURc40z" rel="noopener">LINEで問い合わせる</a></p>
 
-      <!-- TODO: action の URL は Formspree などで発行したものに差し替えてください -->
-      <form class="contact-form" action="https://formspree.io/f/XXXXXXXX" method="post">
+      <form class="contact-form" action="https://splitforms.com/api/submit" method="POST">
+        <input type="hidden" name="access_key" value="7da215123b7e4e6f9d526a89fe50ad78">
+        <input type="hidden" name="name" value="">
         <div class="row">
-          <label>姓<input type="text" name="姓" autocomplete="family-name" required></label>
-          <label>名<input type="text" name="名" autocomplete="given-name" required></label>
+          <label>姓<input type="text" name="lastname" autocomplete="family-name" required></label>
+          <label>名<input type="text" name="firstname" autocomplete="given-name" required></label>
         </div>
         <label>メールアドレス<input type="email" name="email" autocomplete="email" required></label>
         <label>件名<input type="text" name="subject"></label>
         <label>メッセージ<textarea name="message" rows="7" required></textarea></label>
         <button class="btn" type="submit">送信する</button>
+        <p class="form-status" role="status" aria-live="polite"></p>
         <p class="note">お問い合わせ後、3営業日以内にご返信させて頂きます。ご返信がない場合は迷惑メールフォルダに割り当てられていないかご確認の上、お手数ですが再度お問い合わせをお願い致します。</p>
       </form>
     </div>
@@ -242,6 +244,23 @@ document.querySelectorAll('.ig-toggle').forEach(function(b){
   function set(){document.documentElement.style.setProperty('--hh',h.offsetHeight+'px');}
   set();window.addEventListener('resize',set);window.addEventListener('load',set);
   if(document.fonts&&document.fonts.ready)document.fonts.ready.then(set);
+})();
+</script>
+<script>
+(function(){
+  var f=document.querySelector('.contact-form');if(!f||!window.fetch)return;
+  var st=f.querySelector('.form-status'),btn=f.querySelector('button[type=submit]');
+  f.addEventListener('submit',function(e){
+    e.preventDefault();
+    f.querySelector('[name=name]').value=(f.lastname.value+' '+f.firstname.value).trim();
+    btn.disabled=true;st.className='form-status';st.textContent='送信しています…';
+    fetch(f.action,{method:'POST',headers:{Accept:'application/json'},body:new FormData(f)})
+      .then(function(r){return r.json().catch(function(){return {};}).then(function(d){
+        if(r.ok&&d.success!==false){f.reset();btn.disabled=false;st.className='form-status ok';st.textContent='お問い合わせありがとうございました。3営業日以内にご返信させて頂きます。';}
+        else{throw new Error('send');}
+      });})
+      .catch(function(){btn.disabled=false;st.className='form-status err';st.textContent='送信できませんでした。お手数ですが、メール（oldskool.customguitars@gmail.com）またはLINEでご連絡ください。';});
+  });
 })();
 </script>
 </body>
