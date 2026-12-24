@@ -274,3 +274,24 @@ address{font-style:normal;margin-bottom:1.5rem}
 .form-status{margin:0;min-height:1.4em;font-size:.92rem}
 .form-status.ok{color:var(--aqua-deep);font-weight:700}
 .form-status.err{color:#a3281c}
+
+/* ギター在庫 */
+.site-header ul{gap:.1rem 1.5rem}
+.card h3 a,.card a.thumb{color:inherit;text-decoration:none}
+.card a.thumb{display:block}
+.card h3 a:hover{text-decoration:underline}
+.card h3{padding:0 1rem}
+.spec-line{font-size:.8rem;color:var(--dim);margin:.3rem 1rem .6rem;max-width:none;line-height:1.6}
+.price{font:500 1.15rem/1.4 var(--en);margin:0;color:var(--text)}
+.gd-back{display:inline-block;margin-bottom:1.4rem;font-size:.9rem}
+.gdetail{display:grid;gap:2rem;grid-template-columns:minmax(0,1fr)}
+@media(min-width:900px){.gdetail{grid-template-columns:minmax(0,1.25fr) minmax(0,1fr);gap:3rem;align-items:start}}
+.gdetail .gallery{width:100%;margin:0}
+.thumbs[hidden],.g-nav[hidden]{display:none}
+.gd-info h1{font-size:clamp(1.4rem,2.6vw,2rem);margin:0 0 .8rem}
+.gd-info .price{font-size:1.7rem;margin-bottom:.4rem}
+.gd-status{display:inline-block;margin:0 0 1.4rem;padding:.1rem .9rem;border:1px solid var(--aqua);border-radius:99px;color:var(--aqua);font-size:.85rem}
+.gd-status.sold{border-color:var(--dim);color:var(--dim)}
+.gd-spec{margin:0 0 1.6rem}
+.gd-spec div{display:grid;grid-template-columns:5em 1fr;gap:.2rem 1rem;padding:.7rem 0;border-bottom:1px solid var(--line)}
+.gd-spec dt{color:var(--dim);font-size:.9rem}.gd-spec dd{margin:0}

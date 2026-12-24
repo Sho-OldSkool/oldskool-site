@@ -1,0 +1,104 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>1980s Squier Stratocaster 57仕様 Made in FUJIGEN | OLD SKOOL</title>
+<meta name="description" content="1980s Squier Stratocaster 57仕様 Made in FUJIGEN。¥118,000（税込）。当店にて調整済みのギターです。">
+<meta property="og:title" content="1980s Squier Stratocaster 57仕様 Made in FUJIGEN | OLD SKOOL">
+<meta property="og:description" content="1980s Squier Stratocaster 57仕様 Made in FUJIGEN。¥118,000（税込）。当店にて調整済みのギターです。">
+<meta property="og:type" content="website">
+<meta property="og:image" content="https://oldskoolguitars.com/images/guitar/stockguitar1%20(1).jpg">
+<link rel="icon" href="images/site/logo-mark.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Jost:wght@200;300;400&family=Zen+Kaku+Gothic+New:wght@400;500;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header class="site-header">
+  <a class="brand" href="index.html">
+    <img src="images/site/logo-mark.png" alt="" width="44" height="40">
+    <img src="images/site/logo.png" alt="OLD SKOOL" width="190" height="52">
+  </a>
+  <nav aria-label="メインメニュー">
+    <ul>
+      <li><a href="index.html">ホーム</a></li>
+      <li><a href="stock.html">木材販売</a></li>
+      <li><a href="guitar.html" aria-current="page">ギター在庫</a></li>
+      <li><a href="index.html#service">オーダーメイド</a></li>
+      <li><a href="index.html#gallery">ギャラリー</a></li>
+      <li><a href="index.html#about">当店について</a></li>
+      <li><a href="index.html#contact">お問い合わせ</a></li>
+    </ul>
+  </nav>
+</header>
+
+<main>
+  <section class="block">
+    <div class="wrap">
+      <a class="gd-back" href="guitar.html">← ギター在庫に戻る</a>
+      <div class="gdetail">
+        <div class="gallery" id="gd-gallery">
+          <div class="stage">
+            <button type="button" class="g-nav prev" aria-label="前の写真" hidden>‹</button>
+            <img class="g-main" src="images/guitar/stockguitar1%20(1).jpg" alt="1980s Squier Stratocaster 57仕様 Made in FUJIGEN" width="1200" height="900">
+            <button type="button" class="g-nav next" aria-label="次の写真" hidden>›</button>
+          </div>
+          <div class="thumbs" hidden></div>
+        </div>
+        <div class="gd-info">
+          <h1>1980s Squier Stratocaster 57仕様 Made in FUJIGEN</h1>
+          <p class="price">¥118,000（税込）</p>
+          <p class="gd-status">在庫あり</p>
+          <!-- アピールポイントや説明文を足す場合は、ここに <p>…</p> を追加してください -->
+          <p><a class="btn" href="index.html?item=1980s%20Squier%20Stratocaster%2057%E4%BB%95%E6%A7%98%20Made%20in%20FUJIGEN#contact">このギターについて問い合わせる</a></p>
+        </div>
+      </div>
+    </div>
+  </section>
+</main>
+<footer class="site-footer">
+  <p><a href="tokushoho.html">特定商取引法に基づく表記</a></p>
+  <p class="shop">OLD-SKOOL</p>
+  <ul class="sns">
+    <li><a href="https://line.me/R/ti/p/@736xyrbl" rel="noopener">LINE</a></li>
+    <li><a href="https://www.instagram.com/oldskool_guitars/" rel="noopener">Instagram</a></li>
+    <li><a href="https://twitter.com/oldskool_guitar" rel="noopener">X</a></li>
+    <li><a href="https://www.youtube.com/channel/UCqUrzCrfnKEWwifP2FxaxGQ" rel="noopener">YouTube</a></li>
+  </ul>
+</footer>
+<script>
+(function(){
+  var base='images/guitar/',prefix='stockguitar1',max=40,box=document.getElementById('gd-gallery');if(!box)return;
+  var main=box.querySelector('.g-main'),prev=box.querySelector('.prev'),next=box.querySelector('.next'),th=box.querySelector('.thumbs');
+  var alt=main.alt,urls=[],items=[],cur=0,x0=null;
+  function src(i){return base+prefix+'%20('+i+').jpg';}
+  function probe(i){
+    if(i>max)return build();
+    var im=new Image();im.onload=function(){urls.push(src(i));probe(i+1);};im.onerror=build;im.src=src(i);
+  }
+  function show(i,scroll){
+    cur=(i+urls.length)%urls.length;main.src=urls[cur];
+    items.forEach(function(b,k){if(k===cur)b.setAttribute('aria-current','true');else b.removeAttribute('aria-current');});
+    if(scroll)th.scrollTo({left:items[cur].offsetLeft-(th.clientWidth-items[cur].offsetWidth)/2,behavior:'smooth'});
+  }
+  function build(){
+    if(urls.length<2)return;
+    urls.forEach(function(u,i){
+      var b=document.createElement('button');b.type='button';b.className='g-item';b.setAttribute('aria-label',(i+1)+'枚目の写真を表示');
+      var im=document.createElement('img');im.src=u;im.alt='';im.width=200;im.height=200;im.loading='lazy';b.appendChild(im);
+      b.addEventListener('click',function(){show(i,true);});th.appendChild(b);items.push(b);
+    });
+    th.hidden=false;prev.hidden=false;next.hidden=false;show(0,false);
+    prev.addEventListener('click',function(){show(cur-1,true);});
+    next.addEventListener('click',function(){show(cur+1,true);});
+    box.addEventListener('keydown',function(e){if(e.key==='ArrowLeft')show(cur-1,true);if(e.key==='ArrowRight')show(cur+1,true);});
+    main.addEventListener('touchstart',function(e){x0=e.touches[0].clientX;},{passive:true});
+    main.addEventListener('touchend',function(e){if(x0===null)return;var d=e.changedTouches[0].clientX-x0;if(Math.abs(d)>50)show(cur+(d<0?1:-1),true);x0=null;});
+  }
+  probe(1);
+})();
+</script>
+</body>
+</html>

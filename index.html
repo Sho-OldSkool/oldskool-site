@@ -24,6 +24,7 @@
     <ul>
       <li><a href="index.html" aria-current="page">ホーム</a></li>
       <li><a href="stock.html">木材販売</a></li>
+      <li><a href="guitar.html">ギター在庫</a></li>
       <li><a href="index.html#service">オーダーメイド</a></li>
       <li><a href="index.html#gallery">ギャラリー</a></li>
       <li><a href="index.html#about">当店について</a></li>
@@ -261,6 +262,13 @@ document.querySelectorAll('.ig-toggle').forEach(function(b){
       });})
       .catch(function(){btn.disabled=false;st.className='form-status err';st.textContent='送信できませんでした。お手数ですが、メール（oldskool.customguitars@gmail.com）またはLINEでご連絡ください。';});
   });
+})();
+</script>
+<script>
+(function(){
+  var item=new URLSearchParams(location.search).get('item');if(!item)return;
+  var s=document.querySelector('.contact-form [name=subject]');
+  if(s&&!s.value)s.value=item+'について';
 })();
 </script>
 </body>
