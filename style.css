@@ -313,3 +313,11 @@ address{font-style:normal;margin-bottom:1.5rem}
 .gd-buy .btn{display:block;text-align:center}
 .gd-note{font-size:.8rem;color:var(--dim);margin:1rem 0 0;max-width:none}
 .gd-note a{color:var(--aqua)}
+
+/* 折り返しの調整(言葉の途中で切れないようにする) */
+.gd-info h1,.card h3{word-break:keep-all;overflow-wrap:anywhere;text-wrap:balance}
+.gd-desc p{text-wrap:pretty}
+.gd-list{margin:0 0 .8rem;padding-left:1.4em}
+
+/* フッターのロゴ */
+.site-footer .shop img{width:140px;height:auto;margin:0 auto}
