@@ -295,3 +295,21 @@ address{font-style:normal;margin-bottom:1.5rem}
 .gd-spec{margin:0 0 1.6rem}
 .gd-spec div{display:grid;grid-template-columns:5em 1fr;gap:.2rem 1rem;padding:.7rem 0;border-bottom:1px solid var(--line)}
 .gd-spec dt{color:var(--dim);font-size:.9rem}.gd-spec dd{margin:0}
+
+/* タグ(丸で囲んだ表示) */
+.tags{list-style:none;display:flex;flex-wrap:wrap;justify-content:center;gap:.4rem;margin:.5rem 1rem .7rem;padding:0}
+.tags li{padding:.1rem .85rem;border:1px solid var(--dim);border-radius:99px;font-size:.78rem;line-height:1.6;color:var(--text)}
+
+/* ギター専用ページ: 左=写真とサムネイル / 右=タイトル・説明・価格・問い合わせ */
+.g-zoom{display:block;cursor:zoom-in}
+.gd-hint{font-size:.8rem;color:var(--dim);margin:.2rem 0 0;max-width:none}
+.gd-info .tags{justify-content:flex-start;margin:0 0 1.4rem}
+.gd-h{font-size:.95rem;font-weight:500;color:var(--dim);margin:0 0 .6rem;padding-top:1.2rem;border-top:1px solid var(--line)}
+.gd-desc{margin-bottom:1.6rem}
+.gd-desc p{margin:0 0 .8rem;max-width:none}
+.gd-buy{padding:1.4rem;border:1px solid var(--line);background:var(--ink-2)}
+.gd-buy .price{font-size:1.7rem;margin:0 0 .4rem}
+.gd-buy .gd-status{margin-bottom:1.2rem}
+.gd-buy .btn{display:block;text-align:center}
+.gd-note{font-size:.8rem;color:var(--dim);margin:1rem 0 0;max-width:none}
+.gd-note a{color:var(--aqua)}

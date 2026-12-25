@@ -42,17 +42,27 @@
         <div class="gallery" id="gd-gallery">
           <div class="stage">
             <button type="button" class="g-nav prev" aria-label="前の写真" hidden>‹</button>
-            <img class="g-main" src="images/guitar/stockguitar1%20(1).jpg" alt="1980s Squier Stratocaster 57仕様 Made in FUJIGEN" width="1200" height="900">
+            <a class="g-zoom" href="images/guitar/stockguitar1%20(1).jpg" target="_blank" rel="noopener" aria-label="拡大写真を新しいタブで開く"><img class="g-main" src="images/guitar/stockguitar1%20(1).jpg" alt="1980s Squier Stratocaster 57仕様 Made in FUJIGEN" width="1200" height="900"></a>
             <button type="button" class="g-nav next" aria-label="次の写真" hidden>›</button>
           </div>
           <div class="thumbs" hidden></div>
+          <p class="gd-hint">写真を押すと、拡大写真が新しいタブで開きます。</p>
         </div>
         <div class="gd-info">
           <h1>1980s Squier Stratocaster 57仕様 Made in FUJIGEN</h1>
-          <p class="price">¥118,000（税込）</p>
-          <p class="gd-status">在庫あり</p>
-          <!-- アピールポイントや説明文を足す場合は、ここに <p>…</p> を追加してください -->
-          <p><a class="btn" href="index.html?item=1980s%20Squier%20Stratocaster%2057%E4%BB%95%E6%A7%98%20Made%20in%20FUJIGEN#contact">このギターについて問い合わせる</a></p>
+          <ul class="tags"><li>USED</li><li>他社既製品</li></ul>
+          <h2 class="gd-h">商品説明</h2>
+          <div class="gd-desc">
+            <p>1980年代製、57仕様のSquier Stratocaster（Made in FUJIGEN）です。</p>
+            <p>当店にて調整を行っています。</p>
+            <!-- 商品説明・アピールポイントは、ここに <p>…</p> を追加・修正してください -->
+          </div>
+          <div class="gd-buy">
+            <p class="price">¥118,000（税込）</p>
+            <p class="gd-status">在庫あり</p>
+            <a class="btn" href="index.html?item=1980s%20Squier%20Stratocaster%2057%E4%BB%95%E6%A7%98%20Made%20in%20FUJIGEN#contact">このギターについて問い合わせる</a>
+            <p class="gd-note">お支払い・返品などについては、<a href="tokushoho.html">特定商取引法に基づく表記</a>をご確認ください。</p>
+          </div>
         </div>
       </div>
     </div>
@@ -71,7 +81,7 @@
 <script>
 (function(){
   var base='images/guitar/',prefix='stockguitar1',max=40,box=document.getElementById('gd-gallery');if(!box)return;
-  var main=box.querySelector('.g-main'),prev=box.querySelector('.prev'),next=box.querySelector('.next'),th=box.querySelector('.thumbs');
+  var main=box.querySelector('.g-main'),link=box.querySelector('.g-zoom'),prev=box.querySelector('.prev'),next=box.querySelector('.next'),th=box.querySelector('.thumbs');
   var alt=main.alt,urls=[],items=[],cur=0,x0=null;
   function src(i){return base+prefix+'%20('+i+').jpg';}
   function probe(i){
@@ -79,7 +89,7 @@
     var im=new Image();im.onload=function(){urls.push(src(i));probe(i+1);};im.onerror=build;im.src=src(i);
   }
   function show(i,scroll){
-    cur=(i+urls.length)%urls.length;main.src=urls[cur];
+    cur=(i+urls.length)%urls.length;main.src=urls[cur];link.href=urls[cur];
     items.forEach(function(b,k){if(k===cur)b.setAttribute('aria-current','true');else b.removeAttribute('aria-current');});
     if(scroll)th.scrollTo({left:items[cur].offsetLeft-(th.clientWidth-items[cur].offsetWidth)/2,behavior:'smooth'});
   }
