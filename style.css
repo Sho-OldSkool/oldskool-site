@@ -321,3 +321,6 @@ address{font-style:normal;margin-bottom:1.5rem}
 
 /* フッターのロゴ */
 .site-footer .shop img{width:140px;height:auto;margin:0 auto}
+
+/* 状態の表示がないカード(その他木材)も、ほかのカードと、ボタンの高さをそろえる */
+.card .btn.spacer{margin-top:3.05rem}
